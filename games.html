@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games — Brewed Mechanics</title>
+  <meta name="description" content="Games and game mechanics I'm designing — playable builds, prototypes, and ideas still brewing.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="4.5"/></svg>
+        Brewed Mechanics
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="games.html" aria-current="page">Games</a></li>
+        <li><a href="brewing.html">Brewing</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Brewing mechanics</p>
+        <h1>Games</h1>
+        <p>Everything I'm designing, from finished and playable to barely-a-sketch. Click a tile to play or read more.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem">
+      <div class="container">
+        <div class="filter-bar" data-game-filters role="group" aria-label="Filter games by status">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="playable" aria-pressed="false">Playable</button>
+          <button data-filter="in-progress" aria-pressed="false">In progress</button>
+          <button data-filter="prototype" aria-pressed="false">Prototypes</button>
+          <button data-filter="idea" aria-pressed="false">Coming soon</button>
+        </div>
+
+        <!-- Tiles are generated from js/games-data.js — edit that file to change them. -->
+        <div class="game-grid" data-game-grid></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span data-year></span> Brewed Mechanics</span>
+      <span><a href="swordsmith/support.html">Swordsmith support</a> · <a href="swordsmith/privacy.html">Privacy</a> · <a href="about.html#contact">Get in touch</a></span>
+    </div>
+  </footer>
+
+  <script src="js/games-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

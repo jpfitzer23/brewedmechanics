@@ -1,0 +1,9 @@
+# Keep out of the public site
+.claude/
+IMG_*
+*.jpeg
+*.HEIC
+*.heic
+Thumbs.db
+desktop.ini
+.DS_Store

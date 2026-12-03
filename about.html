@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About me — Brewed Mechanics</title>
+  <meta name="description" content="About the person behind Brewed Mechanics.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="4.5"/></svg>
+        Brewed Mechanics
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About me</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="brewing.html">Brewing</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">The brewer behind the mechanics</p>
+        <h1>About me</h1>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem">
+      <div class="container about-grid">
+        <!-- A second photo is ready at images/me-2.jpg if you'd rather use that one -->
+        <div class="portrait"><img src="images/me.jpg" alt="Smiling at a restaurant table with a martini"></div>
+
+        <div class="about-body">
+          <h2>Hi, I'm [Your Name].</h2>
+          <p>[A couple of sentences about who you are — where you're based, what you do day to day, and how you ended up with three very different brewing hobbies.]</p>
+          <p>Brewed Mechanics started as a pun and stuck. I like making things that take patience and iteration: a beer recipe gets tweaked batch after batch, a pour-over gets dialed in a gram at a time, and a game mechanic gets playtested until it finally clicks.</p>
+
+          <ul class="fact-list">
+            <li><span>🍺</span><span><strong>Beer:</strong> [your go-to style or the batch you're proudest of]</span></li>
+            <li><span>☕</span><span><strong>Coffee:</strong> [your daily brew method]</span></li>
+            <li><span>⚙️</span><span><strong>Games:</strong> I make games solo. My first finished one is <a href="swordsmith.html">Swordsmith: Idle Forge</a>, a cosy idle roguelike for iPhone and iPad.</span></li>
+          </ul>
+
+          <h3 id="contact">Get in touch</h3>
+          <p>Want to swap recipes or playtest something? Reach me at <a href="mailto:Josh@Brewedmechanics.com">Josh@Brewedmechanics.com</a>.</p>
+          <div class="btn-row" style="margin-top:0.5rem">
+            <!-- Replace the # with your profile links, or delete the ones you don't use -->
+            <a class="btn" href="#">itch.io</a>
+            <a class="btn" href="#">GitHub</a>
+            <a class="btn" href="#">Untappd</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span data-year></span> Brewed Mechanics</span>
+      <span><a href="swordsmith/support.html">Swordsmith support</a> · <a href="swordsmith/privacy.html">Privacy</a> · <a href="about.html#contact">Get in touch</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

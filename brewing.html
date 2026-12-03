@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brewing — Brewed Mechanics</title>
+  <meta name="description" content="Homebrewed beer and coffee: recipes, batch notes, and gear.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="4.5"/></svg>
+        Brewed Mechanics
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="brewing.html" aria-current="page">Brewing</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Brewing hobbies</p>
+        <h1>Beer & coffee</h1>
+        <p>Two kinds of brewing, both about patience and small adjustments. Recipes, tasting notes and lessons learned.</p>
+        <div class="subnav btn-row">
+          <a class="btn" href="#beer">🍺 Beer</a>
+          <a class="btn" href="#coffee">☕ Coffee</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BEER ===================== -->
+    <section class="section" id="beer">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="brew-section-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h10v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8z"/><path d="M15 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M5 8a2.5 2.5 0 0 1 2-4 3 3 0 0 1 5 0 2.5 2.5 0 0 1 3 4"/><path d="M8.5 12v6M11.5 12v6"/></svg>
+            Beer brew log
+          </h2>
+          <p>Batches I've brewed, newest first. Copy a card to log a new one.</p>
+        </div>
+
+        <div class="log-grid">
+          <article class="log-card">
+            <h3>Batch name</h3>
+            <div class="meta">Style · Brewed [month year]</div>
+            <dl class="stats">
+              <div><dt>ABV</dt><dd>5.4%</dd></div>
+              <div><dt>IBU</dt><dd>35</dd></div>
+              <div><dt>Batch</dt><dd>5 gal</dd></div>
+            </dl>
+            <p>Tasting notes and what you'd change next time.</p>
+          </article>
+          <article class="log-card">
+            <h3>Batch name</h3>
+            <div class="meta">Style · Brewed [month year]</div>
+            <dl class="stats">
+              <div><dt>ABV</dt><dd>6.8%</dd></div>
+              <div><dt>IBU</dt><dd>60</dd></div>
+              <div><dt>Batch</dt><dd>5 gal</dd></div>
+            </dl>
+            <p>Tasting notes and what you'd change next time.</p>
+          </article>
+          <article class="log-card">
+            <h3>Next up</h3>
+            <div class="meta">Planning</div>
+            <dl class="stats">
+              <div><dt>ABV</dt><dd>—</dd></div>
+              <div><dt>IBU</dt><dd>—</dd></div>
+              <div><dt>Batch</dt><dd>—</dd></div>
+            </dl>
+            <p>What's on the brew schedule.</p>
+          </article>
+        </div>
+
+        <ul class="setup-list">
+          <li><strong>System</strong>[e.g. all-grain BIAB]</li>
+          <li><strong>Fermenter</strong>[your fermenter]</li>
+          <li><strong>Serving</strong>[kegs / bottles]</li>
+          <li><strong>Favorite style</strong>[style]</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== COFFEE ===================== -->
+    <section class="section" id="coffee">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="brew-section-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg>
+            Coffee notes
+          </h2>
+          <p>Recipes I keep coming back to and beans worth mentioning.</p>
+        </div>
+
+        <div class="log-grid">
+          <article class="log-card coffee">
+            <h3>Everyday pour-over</h3>
+            <div class="meta">Method · [e.g. V60]</div>
+            <dl class="stats">
+              <div><dt>Dose</dt><dd>20 g</dd></div>
+              <div><dt>Water</dt><dd>320 g</dd></div>
+              <div><dt>Time</dt><dd>3:00</dd></div>
+            </dl>
+            <p>Grind setting, water temp and pour schedule.</p>
+          </article>
+          <article class="log-card coffee">
+            <h3>Espresso</h3>
+            <div class="meta">Method · [your machine]</div>
+            <dl class="stats">
+              <div><dt>Dose</dt><dd>18 g</dd></div>
+              <div><dt>Yield</dt><dd>36 g</dd></div>
+              <div><dt>Time</dt><dd>28 s</dd></div>
+            </dl>
+            <p>How you dial in a new bag.</p>
+          </article>
+          <article class="log-card coffee">
+            <h3>Bean of the month</h3>
+            <div class="meta">Roaster · Origin</div>
+            <dl class="stats">
+              <div><dt>Process</dt><dd>Washed</dd></div>
+              <div><dt>Roast</dt><dd>Light</dd></div>
+              <div><dt>Rating</dt><dd>4/5</dd></div>
+            </dl>
+            <p>Tasting notes.</p>
+          </article>
+        </div>
+
+        <ul class="setup-list">
+          <li><strong>Grinder</strong>[your grinder]</li>
+          <li><strong>Brewers</strong>[your brewers]</li>
+          <li><strong>Kettle</strong>[your kettle]</li>
+          <li><strong>Go-to roaster</strong>[roaster]</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span data-year></span> Brewed Mechanics</span>
+      <span><a href="swordsmith/support.html">Swordsmith support</a> · <a href="swordsmith/privacy.html">Privacy</a> · <a href="about.html#contact">Get in touch</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
